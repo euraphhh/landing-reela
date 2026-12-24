@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "@/styles/globals.css";
 import { interDisplay, unbounded } from "./fonts";
 import { temaScript } from "./tema-script";
+import { emBreveScript } from "./em-breve-script";
 import { SITE_URL } from "@/lib/site";
 import { Analytics } from "@vercel/analytics/next";
 
@@ -23,9 +24,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="pt-BR" data-tema="madrugada" className={`${unbounded.variable} ${interDisplay.variable}`} suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: emBreveScript }} />
         <script dangerouslySetInnerHTML={{ __html: temaScript }} />
       </head>
-      <body>{children}<Analytics /></body>
+      <body>
+        <div className="em-breve-tela">
+          <h1 className="t-display">onde a reela foi parar?</h1>
+          <p>em breve</p>
+        </div>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

@@ -26,7 +26,7 @@ export function Rodape({ className }: { className?: string }) {
     <footer className={className} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 16, flexWrap: "wrap" }}>
       <span style={{ display: "flex", alignItems: "center", gap: 24, flexWrap: "wrap" }}>
         <Parceiro />
-        <span className="t-credit">© {new Date().getFullYear()} reela music</span>
+        <span className="t-credit" suppressHydrationWarning>© {new Date().getFullYear()} reela music</span>
       </span>
       <span className="t-credit" style={{ display: "flex", gap: 16, alignItems: "center" }}>
         <a href="/privacy/" className="lnk-rodape">privacidade</a>

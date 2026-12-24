@@ -85,7 +85,7 @@ export function Replay() {
       <footer className={s.rodape}>
         <span style={{ display: "flex", alignItems: "center", gap: 24, flexWrap: "wrap" }}>
           <Parceiro />
-          <span className="t-credit">© {new Date().getFullYear()} reela music</span>
+          <span className="t-credit" suppressHydrationWarning>© {new Date().getFullYear()} reela music</span>
         </span>
         <span className="t-credit" style={{ display: "flex", gap: 16, alignItems: "center" }}>
           <a href="/privacy/" className="lnk-rodape">privacidade</a>

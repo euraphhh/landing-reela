@@ -89,3 +89,15 @@ main:focus { outline: none; }
 html.entra header .sym-anim { visibility: hidden; }
 #top:focus { outline: none; }
 .bs { flex: none; margin-right: 8px; vertical-align: -0.15em; }
+
+/* tela "onde a reela foi parar?" (ver em-breve-script.ts): sempre branco no preto */
+.em-breve-tela { display: none; }
+html.em-breve, html.em-breve body { background: #000; }
+html.em-breve body > :not(.em-breve-tela) { display: none !important; }
+html.em-breve .em-breve-tela {
+  min-height: 100svh; padding: 32px var(--gutter);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px;
+  text-align: center; background: #000; color: #fff;
+}
+.em-breve-tela .t-display { max-width: 12ch; }
+.em-breve-tela p { margin: 0; }

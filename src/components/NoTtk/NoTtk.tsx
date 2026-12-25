@@ -53,7 +53,8 @@ export function NoTtk() {
 
         {saiu ? (
           <div className={s.acao}>
-            <p>{LINKS.length ? "ouve de madrugada. salva pra voltar." : "procura NO TTK onde você ouve música."}</p>
+            <p>ouve de madrugada. salva pra voltar.</p>
+            {LINKS.length === 0 && <a className={s.bt} href={NO_TTK.link} target="_blank" rel="noopener noreferrer">ouvir agora <span aria-hidden="true">↗</span></a>}
             {LINKS.map((l, i) => (
               <a key={l.nome} className={i ? s.bt2 : s.bt} href={l.href} target="_blank" rel="noopener noreferrer">ouvir no {l.nome} <span aria-hidden="true">↗</span></a>
             ))}
@@ -61,7 +62,8 @@ export function NoTtk() {
         ) : (
           <div className={s.acao}>
             <p>ela curtiu de novo. e não mandou nada.</p>
-            <a className={s.bt} href={apple ? "/no-ttk/lembrete.ics" : AGENDA} {...(apple ? {} : { target: "_blank", rel: "noopener noreferrer" })}>me lembra quando sair <span aria-hidden="true">→</span></a>
+            <a className={s.bt} href={NO_TTK.link} target="_blank" rel="noopener noreferrer">salvar antes <span aria-hidden="true">↗</span></a>
+            <a className={s.bt2} href={apple ? "/no-ttk/lembrete.ics" : AGENDA} {...(apple ? {} : { target: "_blank", rel: "noopener noreferrer" })}>me lembra quando sair <span aria-hidden="true">→</span></a>
             <Lista origem="no-ttk" />
           </div>
         )}

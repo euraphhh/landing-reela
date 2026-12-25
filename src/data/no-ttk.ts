@@ -2,7 +2,9 @@
 export const NO_TTK = {
   /** 10/01/2027, 00h de Brasília. na hora a seção troca o lembrete pelos links */
   sai: "2027-01-10T00:00:00-03:00",
-  /** cole aqui no dia. vazio = botão não aparece */
+  /** pré-save da Symphonic. depois do lançamento o mesmo endereço leva às plataformas */
+  link: "https://symphonic.fm/no-ttk",
+  /** opcional: links diretos no dia. sem nenhum, a seção usa o link da Symphonic */
   links: [
     { nome: "spotify", href: "" },
     { nome: "apple music", href: "" },

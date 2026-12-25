@@ -2,6 +2,13 @@
   "_obs": "trechos do fundo do hero. 'arquivo' = nome em docs/canvas/originais/ (fora do git, vídeos grandes). inicio/duracao em segundos; sem inicio, pega a partir de 30% do vídeo. 'release' = id do lançamento (aparece no crédito do hero). rode `npm run canvas` (precisa do ffmpeg instalado). 'usar': false deixa o trecho fora sem apagar a configuração.",
   "clips": [
     {
+      "id": "no-ttk",
+      "arquivo": "NO_TTK_fundo_hero.mp4",
+      "inicio": 0,
+      "duracao": 7,
+      "legenda": "NO TTK"
+    },
+    {
       "id": "nin-rua",
       "arquivo": "vidssave.com CALEBB - NIN@ 🎸 480P.mp4",
       "inicio": 18,

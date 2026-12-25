@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy/" },
 };
 
-const ATUALIZADO = "23 de novembro de 2026";
+const ATUALIZADO = "25 de dezembro de 2026";
 
 export default function Privacidade() {
   return (
@@ -18,7 +18,7 @@ export default function Privacidade() {
         <header className={s.cab}>
           <span className="t-credit">atualizado em {ATUALIZADO}</span>
           <h1 className="t-display">privacidade.</h1>
-          <p className={s.lead}>curto e direto: a reela não rastreia você. o que existe está aqui.</p>
+          <p className={s.lead}>curto e direto: a reela não segue você pela internet. o que existe está aqui.</p>
         </header>
 
         <section className={s.bloco} aria-labelledby="p-guarda">
@@ -28,7 +28,7 @@ export default function Privacidade() {
             <li><strong>a escolha de tema</strong> (claro ou escuro), se você trocar no botão.</li>
             <li><strong>que a animação de entrada já tocou</strong>, para ela não repetir a cada página.</li>
           </ul>
-          <p>não usamos cookies próprios, analytics, pixel de anúncio nem nada que identifique você. fontes e capas são servidas pelo próprio site.</p>
+          <p>não usamos cookies próprios nem pixel de anúncio. contamos visitas com o Vercel Analytics, que não usa cookies e não identifica você. fontes e capas são servidas pelo próprio site.</p>
         </section>
 
         <section className={s.bloco} aria-labelledby="p-spotify">
@@ -47,9 +47,14 @@ export default function Privacidade() {
           <p>o botão &ldquo;mandar faixa&rdquo; abre o seu próprio aplicativo de e-mail. o que você enviar chega só para a reela, é usado só para ouvir e responder, e não é repassado para ninguém.</p>
         </section>
 
+        <section className={s.bloco} id="email" aria-labelledby="p-lista">
+          <h2 className="t-heading" id="p-lista">quando você deixa seu e-mail</h2>
+          <p>se você pedir pra ser avisado, guardamos só o seu e-mail, a data e a parte do site de onde ele veio, no Supabase, em servidores no Brasil. usamos só para avisar de lançamentos da reela, com o seu consentimento, e não repassamos para ninguém. para sair da lista, é só pedir no e-mail abaixo.</p>
+        </section>
+
         <section className={s.bloco} aria-labelledby="p-direitos">
           <h2 className="t-heading" id="p-direitos">seus direitos</h2>
-          <p>pela LGPD, você pode pedir para saber, corrigir ou apagar qualquer dado seu que a reela tenha (na prática, os e-mails que você mandou). escreve para <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</p>
+          <p>pela LGPD, você pode pedir para saber, corrigir ou apagar qualquer dado seu que a reela tenha (na prática, o seu endereço na lista e os e-mails que você mandou). escreve para <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</p>
         </section>
 
         <Rodape />

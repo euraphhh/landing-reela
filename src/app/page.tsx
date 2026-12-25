@@ -3,6 +3,7 @@ import { SomProvider } from "@/hooks/useSom";
 import { Barra } from "@/components/Barra/Barra";
 import { Hero } from "@/components/Hero/Hero";
 import { Grao } from "@/components/Grao/Grao";
+import { NoTtk } from "@/components/NoTtk/NoTtk";
 import { Laco } from "@/components/Laco/Laco";
 import { QuemPassou } from "@/components/QuemPassou/QuemPassou";
 import { Selo } from "@/components/Selo/Selo";
@@ -19,6 +20,7 @@ export default function Home() {
         <Barra />
         <main id="content" tabIndex={-1}>
           <Hero />
+          <NoTtk />
           <Laco />
           <QuemPassou limite={12} />
           <Selo />
